@@ -9,4 +9,45 @@ body {
   padding: 0;
 }
 
-/* Add styles here! */
+header {
+    border-bottom: 8px solid hsl(0deg, 0%, 60%);
+}
+.intro-chunk {
+    padding: 40px 24px;
+}
+.title {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+strong {
+    color: hsl(160deg, 100%, 30%);
+}
+header p {
+    max-width: 400px;
+}
+
+main {
+    background-color: hsl(0deg, 0%, 40%);
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+p {
+    font-size: 1.25rem;
+}
+.max-width-wrapper {
+    margin: 0 auto;
+    max-width: 800px;
+}
+.card {
+    padding: 8px 24px;
+    background-color: hsl(0deg, 0%, 100%);
+    border-bottom: 8px solid hsl(0deg, 0%, 60%);
+}
+.indented-heading {
+    background-color: hsl(45deg, 100%, 50%);
+    max-width: max-content;
+    padding: 16px 24px 16px 32px;
+    margin-top: 0;
+    margin-left: -32px;
+    border-bottom: 8px solid hsl(45deg, 100%, 40%);
+}
